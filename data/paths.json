@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "lwc",
+    "title": "Lightning Web Components",
+    "short": "LWC",
+    "level": "Beginner to intermediate",
+    "icon": "bolt",
+    "summary": "Learn how LWC works, from what a component is to lifecycle hooks, data binding, events and Lightning Message Service. Every lesson is framed the way interviewers ask about it.",
+    "keywords": ["lwc", "lightning web component", "aura", "lifecycle", "data binding", "lightning message", "auraenabled", "@wire"],
+    "videos": ["LDfWFLcHG4I", "i6E-rG1luVw", "Gip0_EPRHPs", "kIzxFPCTV4c", "v2I2hwyhKFo", "u1DG47QSsIM", "yTTPLcbi3mw", "ce8OwSir1oI", "1Yr_ZHWo3bc", "aD0yZSV43bE", "yFDc-xkHksA", "F6ibGTKkK8c", "SNaDz_dHhjE"]
+  },
+  {
+    "slug": "apex-and-integration",
+    "title": "Apex and integration",
+    "short": "Apex",
+    "level": "Intermediate",
+    "icon": "code",
+    "summary": "Learn governor limits, asynchronous Apex, deployment rules and how Salesforce talks to other systems. Short lessons on the questions developers get asked most.",
+    "keywords": ["apex", "governor", "batch", "future", "queueable", "integration", "wsdl", "web service", "callout", "deploy", "custom label", "trigger", "soql"],
+    "videos": ["ThODDrvBxD8", "lMtVZ0qRCQ4", "PvFeC0MiZEQ", "Ir-om3UcbLs", "P2w585e1kXU", "-lzkns46IBQ", "_yxt9CbjHy8", "AUuSWfW6J5k", "oquIhfIljEg", "2dsLd2TJUOE"]
+  },
+  {
+    "slug": "admin-interview-prep",
+    "title": "Admin and interview prep",
+    "short": "Interviews",
+    "level": "All levels",
+    "icon": "chat",
+    "summary": "Practice the admin, Flow and scenario-based questions that come up in Salesforce interviews, with clear explanations of roles, profiles, objects and security.",
+    "keywords": ["interview", "admin", "flow", "role", "profile", "object", "scenario", "business administration"],
+    "videos": ["ub1YIrz1Lhc", "2FMXOVgoIFY", "16Y6sVCABrk", "hLxgJjCMcr0", "8IAUzbGCsO4", "5IgQtbSb7gM", "NcvgQd3wgsQ", "HTYJsqHG1-4"]
+  },
+  {
+    "slug": "apex-specialist-superbadge",
+    "title": "Apex Specialist Superbadge",
+    "short": "Apex superbadge",
+    "level": "Intermediate",
+    "icon": "badge",
+    "summary": "A step-by-step walkthrough of the Apex Specialist Superbadge: org setup, automation, callouts, scheduling and the tests that prove it all works.",
+    "keywords": ["apex specialist"],
+    "videos": ["HGTCAcDPKck", "PQUw0Wn_vek", "WUvhHgrOMqY", "SYSLgRdRk4g", "WXiJPp6GTDU", "s-1tbFcJW2U", "Ng-Qfb4EVIY", "ubrns6K0FD4"]
+  },
+  {
+    "slug": "service-cloud-specialist-superbadge",
+    "title": "Service Cloud Specialist Superbadge",
+    "short": "Service superbadge",
+    "level": "Intermediate",
+    "icon": "headset",
+    "summary": "Build a full Service Cloud setup step by step: agent dashboard, case management, service levels, routing, Lightning Knowledge, automation and reporting.",
+    "keywords": ["service cloud specialist"],
+    "videos": ["G7VprtgPszk", "ehYkLQLdiCA", "MJhI6_hg-w0", "AeqsL9vNUbQ", "tYgZE3OqwuI", "000oRfbOtqo", "H5RLpjmE_n4", "UA4rL2BBsQU"]
+  }
+]
